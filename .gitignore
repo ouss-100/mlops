@@ -6,6 +6,7 @@ model.pkl
 mlruns/
 mlflow.db
 model/
+rapport.xml
 
 
 
